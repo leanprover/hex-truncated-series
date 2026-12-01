@@ -10,7 +10,7 @@
       "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
       "name": "HexBasic",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.11.0",
+      "inputRev": "v0.12.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     }
