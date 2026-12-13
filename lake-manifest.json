@@ -7,10 +7,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "f3ec4bd78149d07b4fd2372010563334f285b37e",
+      "rev": "2a29fd928d0a4d9e0dd8146948814ef69112202c",
       "name": "HexBasic",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "v0.12.0",
+      "inputRev": "v0.13.0",
       "inherited": false,
       "configFile": "lakefile.toml"
     }

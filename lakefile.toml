@@ -9,7 +9,7 @@ leanOptions = [
 [[require]]
 name = "HexBasic"
 git = "https://github.com/leanprover/hex-basic.git"
-rev = "v0.12.0"
+rev = "v0.13.0"
 
 [[lean_lib]]
 name = "HexTruncatedSeries"
